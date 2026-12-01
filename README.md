@@ -43,4 +43,4 @@ from promedio import calcular_promedio
 calcular_promedio([10, 20, 30])  # 20.0
 ```
 
-## Autor
+
